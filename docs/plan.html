@@ -8,7 +8,7 @@
 
 <meta name="author" content="Liangliang Zhang, Ph.D.">
 
-<title>Project B Plan – 431 Project A</title>
+<title>Project B Plan – 431 Project B</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -143,7 +143,7 @@ window.Quarto = {
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="./index.html">
-    <span class="navbar-title">431 Project A</span>
+    <span class="navbar-title">431 Project B</span>
     </a>
   </div>
             <div id="quarto-search" class="" title="Search"></div>
@@ -252,7 +252,7 @@ window.Quarto = {
     <div>
     <div class="quarto-title-meta-heading">Modified</div>
     <div class="quarto-title-meta-contents">
-      <p class="date-modified">2025-09-30</p>
+      <p class="date-modified">2025-10-07</p>
     </div>
   </div>
     
@@ -301,7 +301,7 @@ Note
 <p>You need to come up with a meaningful title (containing at most 80 characters) for your work.</p>
 <ol type="1">
 <li>Do not use the terms “Project”, “Plan” or “Project B” or “431” in your title.</li>
-<li>You can use “CHR 2024” as the abbreviation in your title for “County Health Rankings, 2024.”</li>
+<li>You can use “CHR 2025” as the abbreviation in your title for “County Health Rankings, 2025.”</li>
 <li>Your title should be no longer than 80 characters. You can use a subtitle if you like, but the title must stand on its own.</li>
 <li>It’s fine if your title focuses on just one of your three analyses, rather than all three.</li>
 </ol>
@@ -333,7 +333,7 @@ Note
 </section>
 <section id="section-2.-data-ingest" class="level2" data-number="5.2">
 <h2 data-number="5.2" class="anchored" data-anchor-id="section-2.-data-ingest"><span class="header-section-number">5.2</span> Section 2. Data Ingest</h2>
-<p>This section should display the results of following the instructions in Data Task 1 from the <a href="./data.html">Data page</a>. In this section, you should ingest the raw data into <code>chr_2024_raw</code>, selecting the main variables under consideration and then filter to the ranked counties, producing a tibble with 3088 rows and 90 columns. Do not list the tibble, but use R code to demonstrate that your work meets this requirement.</p>
+<p>This section should display the results of following the instructions in Data Task 1 from the <a href="./data.html">Data page</a>. In this section, you should ingest the raw data into <code>chr_2025_raw</code>, selecting the main variables under consideration and then filter to the ranked counties, producing a tibble with 3089 rows and 95 columns. Do not list the tibble, but use R code to demonstrate that your work meets this requirement.</p>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -387,14 +387,14 @@ Note
 </section>
 <section id="section-8.-arranging-and-saving-the-analytic-tibble" class="level2" data-number="5.8">
 <h2 data-number="5.8" class="anchored" data-anchor-id="section-8.-arranging-and-saving-the-analytic-tibble"><span class="header-section-number">5.8</span> Section 8. Arranging and Saving The Analytic Tibble</h2>
-<p>After renaming your variables, arrange the 11 variables in your <strong>chr_2024</strong> tibble into the order specified in <a href="./data.html">Data Task 6</a>.</p>
+<p>After renaming your variables, arrange the 11 variables in your <strong>chr_2025</strong> tibble into the order specified in <a href="./data.html">Data Task 6</a>.</p>
 <p>Then save the tibble as an R data set. Don’t make any changes to the tibble after this point.</p>
 </section>
 <section id="section-9.-print-the-tibble" class="level2" data-number="5.9">
 <h2 data-number="5.9" class="anchored" data-anchor-id="section-9.-print-the-tibble"><span class="header-section-number">5.9</span> Section 9. Print the Tibble</h2>
-<p>You will show that your <strong>chr_2024</strong> tibble is in fact a tibble and not just a data frame by listing it, so that we can see that only the first 10 rows are printed, and the columns are appropriately labeled. The command you want is just:</p>
+<p>You will show that your <strong>chr_2025</strong> tibble is in fact a tibble and not just a data frame by listing it, so that we can see that only the first 10 rows are printed, and the columns are appropriately labeled. The command you want is just:</p>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>chr_2024</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>chr_2025</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </div>
 </section>
 <section id="section-10.-numerical-summaries" class="level2" data-number="5.10">
@@ -419,7 +419,7 @@ Note
 <h3 data-number="5.10.3" class="anchored" data-anchor-id="section-10.3-data_codebook-results"><span class="header-section-number">5.10.3</span> Section 10.3 <code>data_codebook()</code> results</h3>
 <p>Next, run the <code>data_codebook()</code> function from the <code>datawizard</code> package from <code>easystats</code> on your tibble, with two specific settings (max_values = 6 and range_at = 15), as shown below.</p>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="fu">data_codebook</span>(chr_2024, <span class="at">max_values =</span> <span class="dv">6</span>, <span class="at">range_at =</span> <span class="dv">15</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="sourceCode cell-code" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="fu">data_codebook</span>(chr_2025, <span class="at">max_values =</span> <span class="dv">6</span>, <span class="at">range_at =</span> <span class="dv">15</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </div>
 <p>Look over these results to be sure that:</p>
 <ul>
@@ -437,8 +437,9 @@ Note
 <h3 data-number="5.10.4" class="anchored" data-anchor-id="section-10.4-distinct-values"><span class="header-section-number">5.10.4</span> Section 10.4 Distinct Values</h3>
 <p>Fourth and finally, provide counts of distinct values for each of your variables. The following code should be helpful:</p>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>chr_2024 <span class="sc">|&gt;</span> </span>
-<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">summarise</span>(<span class="fu">across</span>(<span class="fu">everything</span>(), <span class="sc">~</span> <span class="fu">n_distinct</span>(.)))</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="sourceCode cell-code" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>chr_2025 <span class="sc">|&gt;</span> </span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">summarise</span>(<span class="fu">across</span>(<span class="fu">everything</span>(), <span class="sc">~</span> <span class="fu">n_distinct</span>(.))) <span class="sc">|&gt;</span></span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>  knitr<span class="sc">::</span><span class="fu">kable</span>()</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </div>
 <p>Be sure to check this output to see that:</p>
 <ul>
@@ -462,7 +463,7 @@ Note
 <li>A1-pre = Analysis 1 predictor</li>
 <li>and so on, leaving the variables not used in Analyses 1-3 with blank roles,</li>
 </ul></li>
-<li>the original <code>vXXX</code> code (leave off the <code>_rawvalue</code>, so it might be <code>v009</code>, for example) for this variable in the CHR 2024 data,</li>
+<li>the original <code>vXXX</code> code (leave off the <code>_rawvalue</code>, so it might be <code>v009</code>, for example) for this variable in the CHR 2025 data,</li>
 <li>the definition of the variable (from CHR) including its units,
 <ul>
 <li>for your binary variable, a clear indication of the cutpoints you used should be provided (what does Low mean and what does High mean?)</li>
@@ -479,7 +480,7 @@ Tip
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Use the <a href="https://www.countyhealthrankings.org/health-data/county-health-rankings-measures">County Health Rankings website’s 2024 Measures list</a>, and in particular the linked information on that page for full descriptions, definitions, years and limitations of the variables you have selected.</p>
+<p>Use the <a href="https://www.countyhealthrankings.org/health-data/county-health-rankings-measures">County Health Rankings website’s 2025 Measures list</a>, and in particular the linked information on that page for full descriptions, definitions, years and limitations of the variables you have selected.</p>
 <ul>
 <li>With regard to the data for Analysis 3 that you obtained from CHR 2019, I provided the relevant information at the end of the instructions for <a href="./data.html#sources-and-years-for-2019-chr-variables">Data Task 5</a>.</li>
 </ul>
@@ -616,7 +617,7 @@ Tip
 <li>Again, after listing your question, it is completely appropriate for you to provide some brief speculation as to the nature of the relationship you anticipate finding based on your hypotheses about the variables you plan to study.</li>
 <li>An example of a dull but moderately effective and minimally appropriate research question for Analysis 3 might be:</li>
 </ul>
-<p><strong>Are there meaningful differences in the mean of [outcome] for counties in 2024 as compared to 2019?</strong></p>
+<p><strong>Are there meaningful differences in the mean of [outcome] for counties in 2025 as compared to 2019?</strong></p>
 <p>Again, you should be able to do a bit better than that.</p>
 </section>
 </section>
@@ -1093,7 +1094,7 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
       &nbsp;
     </div>   
     <div class="nav-footer-center">
-<p>Fall 2024: PQHS/CRSP/MPHP 431 at CWRU with Professor Zhang</p>
+<p>Fall 2025: PQHS/CRSP/MPHP 431 at CWRU with Professor Zhang</p>
 </div>
     <div class="nav-footer-right">
       &nbsp;

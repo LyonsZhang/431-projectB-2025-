@@ -14,7 +14,7 @@ Your Final Submission involves three parts, a portfolio report, a "highlight" vi
 
 ## The Report
 
-You will submit a polished report in both Quarto and HTML, incorporating a total of 17 sections, as described below. You will also submit your main data file (`chr_2024_YOURNAME.Rds`) which should have 11 variables in it. 
+You will submit a polished report in both Quarto and HTML, incorporating a total of 17 sections, as described below. You will also submit your main data file (`chr_2025_YOURNAME.Rds`) which should have 11 variables in it. 
 
 ## The Highlight Video
 
@@ -34,7 +34,7 @@ In this video, you will describe what you believe to be one of the most importan
 
 ## The Self-Evaluation
 
-Once you have submitted the other two elements of your project, you will each (whether working alone or with a partner) submit [a brief self-evaluation via this Google Form](https://forms.gle/cPPnAu4vWWBJXnXm9). The form should take about 10 minutes to complete, and will open for submissions two weeks prior to the deadline.
+Once you have submitted the other two elements of your project, you will each (whether working alone or with a partner) submit [a brief self-evaluation via this Google Form](https://forms.gle/VTHonvBRGhyZe1op8). The form should take about 10 minutes to complete, and will open for submissions two weeks prior to the deadline.
 
 - If you're curious, the form asks you to address multiple issues related to the Project in multiple-choice questions. There are also two little essays that we'll ask for, which should be written independently from your partner (if you have one).
 - You will summarize the key finding of your Project B study in your own well-chosen words (where your response should be in the neighborhood of 75 words, describing one key finding, which might come from any of your three analyses.) 
@@ -46,7 +46,7 @@ All portfolio elements (R data set, Quarto and HTML report, video and self-evalu
 
 - Submit the R data set, Quarto and HTML files and the video files all together to Canvas.
 - If you are working with a partner, one of you submits the R data set, Quarto, HTML and video files to Canvas, and the other partner submits a one-page note to Canvas stating who their partner is and that their partner will submit the materials for their project team. 
-- Everyone (including both members of each team) should fill out [the self-evaluation form](https://forms.gle/cPPnAu4vWWBJXnXm9) **after** all other materials are posted to Canvas.
+- Everyone (including both members of each team) should fill out [the self-evaluation form](https://forms.gle/VTHonvBRGhyZe1op8) **after** all other materials are posted to Canvas.
 
 Late work on the portfolio will be met with **harsh penalties**. Please plan ahead so that you meet the deadline easily.
 
@@ -85,7 +85,7 @@ What was the most important thing you learned as a result of doing this project,
 
 Before submitting your final report, check these things. Your work will receive a better grade if these things are done correctly.
 
-1. There is a meaningful title (of no more than 80 characters, perhaps augmented by a subtitle), set of authors (with full names) and date (in the format 2024-10-30) at the top of your HTML document. Use CHR 2024 as an abbreviation for "County Health Rankings, 2024" throughout your work.
+1. There is a meaningful title (of no more than 80 characters, perhaps augmented by a subtitle), set of authors (with full names) and date (in the format 2025-10-30) at the top of your HTML document. Use CHR 2025 as an abbreviation for "County Health Rankings, 2025" throughout your work.
 2. You have used the section and subsection headings included in the Portfolio template.
 3. Neither `#| include: FALSE` nor `#| eval: FALSE` is used in the project.
 4. The option `knitr::opts_chunk$set(comment = NA)` is set as part of your package loading, to ensure that R results in the HTML are not preceded with ##.
@@ -103,7 +103,7 @@ Before submitting your final report, check these things. Your work will receive 
 
 # Grading the Portfolios
 
-Project B is graded on a scale from 0 to 100, theoretically, although I expect the highest grade to be around 116. Dr. Zhang works with the TAs to provide feedback and grade the projects, but the final Project B grade is determined solely by him.
+Project B is graded on a scale from 0 to 120, theoretically, although I expect the highest grade to be around 116. Dr. Zhang works with the TAs to provide feedback and grade the projects, but the final Project B grade is determined solely by him.
 
 - A successful **Plan** is a mandatory part of Project B, and is worth 20 points as part of the Project B grade. 
 - The **Portfolio Report** is worth 60 points. It is unlikely that anyone will score above 58 points, which is the planned score for a completely accurate and polished report. Most scores will likely fall between 42 and 57 points on this element.

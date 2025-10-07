@@ -38,7 +38,7 @@ There is a Project B Plan template, and a sample Project B Plan, available to yo
 You need to come up with a meaningful title (containing at most 80 characters) for your work.
 
 1. Do not use the terms "Project", "Plan" or "Project B" or "431" in your title. 
-2. You can use "CHR 2024" as the abbreviation in your title for "County Health Rankings, 2024." 
+2. You can use "CHR 2025" as the abbreviation in your title for "County Health Rankings, 2025." 
 3. Your title should be no longer than 80 characters. You can use a subtitle if you like, but the title must stand on its own.
 4. It's fine if your title focuses on just one of your three analyses, rather than all three.
 
@@ -64,7 +64,7 @@ It seems impossible to do this work without the `janitor`, `naniar`, `xfun`, `ea
 
 ## Section 2. Data Ingest
 
-This section should display the results of following the instructions in Data Task 1 from the [Data page](data.qmd). In this section, you should ingest the raw data into `chr_2024_raw`, selecting the main variables under consideration and then filter to the ranked counties, producing a tibble with 3088 rows and 90 columns. Do not list the tibble, but use R code to demonstrate that your work meets this requirement.
+This section should display the results of following the instructions in Data Task 1 from the [Data page](data.qmd). In this section, you should ingest the raw data into `chr_2025_raw`, selecting the main variables under consideration and then filter to the ranked counties, producing a tibble with 3089 rows and 95 columns. Do not list the tibble, but use R code to demonstrate that your work meets this requirement.
 
 ::: {.callout-note}
 
@@ -102,18 +102,18 @@ Use the instructions in [Data Task 5](data.qmd) to include the CHR 2019 version 
 
 ## Section 8. Arranging and Saving The Analytic Tibble
 
-After renaming your variables, arrange the 11 variables in your **chr_2024** tibble into the order specified in [Data Task 6](data.qmd).
+After renaming your variables, arrange the 11 variables in your **chr_2025** tibble into the order specified in [Data Task 6](data.qmd).
 
 Then save the tibble as an R data set. Don't make any changes to the tibble after this point.
 
 ## Section 9. Print the Tibble
 
-You will show that your **chr_2024** tibble is in fact a tibble and not just a data frame by listing it, so that we can see that only the first 10 rows are printed, and the columns are appropriately labeled. The command you want is just:
+You will show that your **chr_2025** tibble is in fact a tibble and not just a data frame by listing it, so that we can see that only the first 10 rows are printed, and the columns are appropriately labeled. The command you want is just:
 
 ```{r}
 #| eval: false
 
-chr_2024
+chr_2025
 ```
 
 ## Section 10. Numerical Summaries
@@ -140,7 +140,7 @@ Next, run the `data_codebook()` function from the `datawizard` package from `eas
 ```{r}
 #| eval: false
 
-data_codebook(chr_2024, max_values = 6, range_at = 15)
+data_codebook(chr_2025, max_values = 6, range_at = 15)
 ```
 
 Look over these results to be sure that:
@@ -160,8 +160,9 @@ Fourth and finally, provide counts of distinct values for each of your variables
 ```{r}
 #| eval: false
 
-chr_2024 |> 
-  summarise(across(everything(), ~ n_distinct(.)))
+chr_2025 |> 
+  summarise(across(everything(), ~ n_distinct(.))) |>
+  knitr::kable()
 ```
 
 Be sure to check this output to see that:
@@ -185,14 +186,14 @@ Second, create a variable description table which contains, for each of the 11 v
     - A1-out = Analysis 1 outcome
     - A1-pre = Analysis 1 predictor
     - and so on, leaving the variables not used in Analyses 1-3 with blank roles,
-- the original `vXXX` code (leave off the `_rawvalue`, so it might be `v009`, for example) for this variable in the CHR 2024 data,
+- the original `vXXX` code (leave off the `_rawvalue`, so it might be `v009`, for example) for this variable in the CHR 2025 data,
 - the definition of the variable (from CHR) including its units,
     - for your binary variable, a clear indication of the cutpoints you used should be provided (what does Low mean and what does High mean?)
 - the year(s) in which the variable was measured (from CHR)
 
 :::{.callout-tip}
 
-Use the [County Health Rankings website's 2024 Measures list](https://www.countyhealthrankings.org/health-data/county-health-rankings-measures), and in particular the linked information on that page for full descriptions, definitions, years and limitations of the variables you have selected. 
+Use the [County Health Rankings website's 2025 Measures list](https://www.countyhealthrankings.org/health-data/county-health-rankings-measures), and in particular the linked information on that page for full descriptions, definitions, years and limitations of the variables you have selected. 
 
 - With regard to the data for Analysis 3 that you obtained from CHR 2019, I provided the relevant information at the end of the instructions for [Data Task 5](data.qmd#sources-and-years-for-2019-chr-variables). 
 
@@ -268,7 +269,7 @@ Here you will propose your Research Question for Analysis 3, and provide some mo
 - Again, after listing your question, it is completely appropriate for you to provide some brief speculation as to the nature of the relationship you anticipate finding based on your hypotheses about the variables you plan to study.
 - An example of a dull but moderately effective and minimally appropriate research question for Analysis 3 might be:
 
-**Are there meaningful differences in the mean of [outcome] for counties in 2024 as compared to 2019?**
+**Are there meaningful differences in the mean of [outcome] for counties in 2025 as compared to 2019?**
 
 Again, you should be able to do a bit better than that.
 

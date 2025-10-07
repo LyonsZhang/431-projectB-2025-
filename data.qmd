@@ -29,7 +29,7 @@ The key elements we'll use are found in the [Rankings Data & Documentation secti
 
 - [the 2025 CHR CSV Analytic Data](https://www.countyhealthrankings.org/sites/default/files/media/document/analytic_data2025.csv) (a .csv file)
 - [the 2025 Data Dictionary](https://www.countyhealthrankings.org/sites/default/files/media/document/DataDictionary_2025.pdf) (PDF)
-- [the 2025 Technical Document](https://www.countyhealthrankings.org/sites/default/files/media/document/2025%20CHRR%20Technical%20Document_1.pdf)
+- [the 2025 Technical Document](https://www.countyhealthrankings.org/sites/default/files/media/document/2025%20CHR%20CSV%20SAS%20Analytic%20Documentation.pdf)
 
 In addition, when building the Codebook as part of your [Project B Plan](plan.qmd), you'll use [this CHR 2025 Measures link](https://www.countyhealthrankings.org/health-data/county-health-rankings-measures) to obtain further details on the variables you select. 
 
@@ -89,10 +89,10 @@ chr_2025_useful <- chr_2025 |>
                       "WI", "WV", "WY"))
 ```
 
-This code should create a `chr_2025_raw` tibble with 3195 rows (observations) and 90 columns (variables). 
+This code should create a `chr_2025_raw` tibble with 3204 rows (observations) and 95 columns (variables). 
 
-To complete Task 1, you'll need to augment the code above to restrict the `chr_2025_raw` data to include only the **3088** rows which have "county_clustered" values of 1, since the other rows will not be used by us in this project. 
-At the end of Task 1, your `chr_2025_raw` tibble should have 3088 rows (counties) and 90 columns (variables).
+To complete Task 1, you'll need to augment the code above to restrict the `chr_2025_raw` data to include only the **3089** rows which have "county_clustered" values of 1, since the other rows will not be used by us in this project. 
+At the end of Task 1, your `chr_2025_raw` tibble should have 3089 rows (counties) and 95 columns (variables).
 
 # Data Task 2. Select six states
 
@@ -137,11 +137,11 @@ Remember to select six states (including `OH`) yielding a total of 300-800 count
 - For example, one possible combination would be `IN` (92), `MD` (24), `NJ` (21), `OR` (36) and `WA` (39) with `OH` (88) yielding exactly 300 counties.
 - another possibility would be `GA` (159), `TX` (244), `IL` (102), `MN` (87) and `KY` (120) with `OH` (88) yielding exactly 800 counties.
 
-After making your selection, and filtering the data, you should have a tibble called `chr_2025` which contains all of the 300-800 counties in your six states, and 90 columns. Be sure that the `state` variable is now a *factor* variable, rather than just a `character` variable in your tibble.
+After making your selection, and filtering the data, you should have a tibble called `chr_2025` which contains all of the 300-800 counties in your six states, and 95 columns. Be sure that the `state` variable is now a *factor* variable, rather than just a `character` variable in your tibble.
 
 # Data Task 3. Select analytic variables
 
-Next, you will select exactly nine variables (columns) from the 90 you should have at the start of Task 3. These nine variables must include the following four:
+Next, you will select exactly nine variables (columns) from the 95 you should have at the start of Task 3. These nine variables must include the following four:
 
 Variable <br /> Name | Description
 -----------: | -------------------------------------------------------------
@@ -173,7 +173,7 @@ Remember that each of your five selections must be a different variable.
 
 ## Information to help select and build a codebook
 
-The [2025 CHR Technical Document](https://www.countyhealthrankings.org/sites/default/files/media/document/2025%20CHRR%20Technical%20Document_1.pdf) file (PDF), and the [2025 Data Dictionary](https://www.countyhealthrankings.org/sites/default/files/media/document/DataDictionary_2025.pdf) file (also PDF) are crucial here, as those are the ones that explain what the available variables mean, and how they should be labeled. 
+The [2025 CHR Technical Document](https://www.countyhealthrankings.org/sites/default/files/media/document/2025%20CHR%20CSV%20SAS%20Analytic%20Documentation.pdf) file (PDF), and the [2025 Data Dictionary](https://www.countyhealthrankings.org/sites/default/files/media/document/DataDictionary_2025.pdf) file (also PDF) are crucial here, as those are the ones that explain what the available variables mean, and how they should be labeled. 
 
 - In building your codebook for the Project B Plan, you will also need look up each measure you select at [this CHR 2025 Measures link](https://www.countyhealthrankings.org/health-data/county-health-rankings-measures), so now would be a good time to do that, as well.
 
@@ -289,9 +289,9 @@ This should result in a `varXXX_grp` variable being in your `chr_2025` now, wher
 
 # Data Task 5. Add data from CHR 2019 for your Analysis 3 outcome
 
-The data in the `431-projectA-chr_2019.csv` file on our [431-data](https://github.com/THOMASELOVE/431-data) repository should be used to pull in the data from CHR 2019.
+The data in the `431-projectB-chr_2019.csv` file on our [431-data](https://github.com/LyonsZhang/PQHS431-data/) repository should be used to pull in the data from CHR 2019.
 
-Assuming you have placed the `431-projectA-chr_2019.csv` file in your R Project directory for Project B, then the following code should pull in the information you'll need into a tibble.
+Assuming you have placed the `431-projectB-chr_2019.csv` file in your R Project directory for Project B, then the following code should pull in the information you'll need into a tibble.
 
 ```{r}
 #| eval: false
@@ -324,9 +324,7 @@ Now look at your result, and rename the two versions of your Analysis 3 outcome 
 
 ::: {.callout-note}
 
-Across all of the states you might have selected back in Data Task 3, each of these variables has information for **2,958** ranked counties in CHR 2025. However, **14** counties were ranked in CHR 2025 but not in CHR 2019. When we join the data in CHR 2025 to the data in CHR 2019, there are **14** counties with missing CHR 2019 data on these variables.
-
-**The affected states** are: CO (1 county with missing CHR 2019 data), ID (1), KS (2), MS (1), MT (2), ND (2), NE (1), OR(1), SD (1), TX (1) and UT (1).
+Across all of the states you might have selected back in Data Task 3, each of these variables has information for **2,957** ranked counties in CHR 2025. However, several counties were ranked in CHR 2025 but not in CHR 2019. When we join the data in CHR 2025 to the data in CHR 2019, there are several counties with missing CHR 2019 data on these variables.
 
 As a result, depending on what states you selected, this joining may or may not produce missing values in your CHR 2019 version of the Analysis 3 outcome.
 :::
@@ -367,6 +365,12 @@ Revise the **chr_2025** tibble to arrange your final tibble's 11 variables in th
 9. your selected (and renamed) variable 5 (from CHR 2025), 
 10. your selected (and renamed) variable 5 (from CHR 2019),
 11. the `county_clustered` variable (whose values must all be 1)
+
+Then, apply the `droplevels()` function to your tibble to remove all unused levels from your factors, so, for instance, instead of R thinking your tibble has 51 different `state` values (including `DC`), it will correctly understand that you have only 6 now. What you're looking for is:
+
+```
+chr_2025 <- chr_2025 |> droplevels()
+```
 
 Save this final **chr_2025** tibble with 11 variables as an R data set (.Rds file) in your R Project, with the file name **chr_2025_YOURNAME.Rds**. You will share this file with us as part of your Project B Plan. If you like, you can store this `.Rds` file in a `data` subdirectory within your R Project.
 

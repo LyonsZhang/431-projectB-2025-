@@ -184,13 +184,13 @@ Then, write a paragraph which summarizes the key limitations of your work in Ana
 - Another issue that is worth discussing is your target population, and what evidence you can describe that might indicate whether your selected states are a representative sample of the US as a whole, or perhaps some particular part of the United States.
 - You should also provide at least one useful "next step" that you could take to improve this analysis (just saying "get more data" isn't a sufficient next step.)
 
-# Analysis 3: Comparing An Outcome in CHR 2024 to its value in CHR 2019
+# Analysis 3: Comparing An Outcome in CHR 2025 to its value in CHR 2019
 
 ## Advice on Variables
 
 Here, we have identified two quantitative variables (the same outcome in two different time periods) which are paired (so that they have a natural link between them, and use the same units of measurement.) 
 
-- Your Analysis 3 material should start with specifications of what the outcome you are studying in this analysis actually means, including its units, and how your samples reported in CHR 2019 and CHR 2024 were created.
+- Your Analysis 3 material should start with specifications of what the outcome you are studying in this analysis actually means, including its units, and how your samples reported in CHR 2019 and CHR 2025 were created.
 
 ## Advice on Summaries
 
@@ -198,7 +198,7 @@ Provide numerical summaries and visualizations of interest that are relevant to 
 
 As part of your summary, produce a three-plot figure using `patchwork` including a boxplot (with violin and the mean indicated), a histogram with a Normal curve, and a Normal Q-Q plot of those paired differences. Be sure to specify your bin width in an effective way for the histogram, and please remind us how many "pairs" of values you have to work with in your subtitle.
 
-You will also need to provide some evidence on how well the "pairing" worked in this setting, by estimating and interpreting the Pearson correlation between the CHR 2019 and CHR 2024 values.
+You will also need to provide some evidence on how well the "pairing" worked in this setting, by estimating and interpreting the Pearson correlation between the CHR 2019 and CHR 2025 values.
 
 ## Advice on Approach
 
@@ -217,7 +217,7 @@ In the first paragraph, you should provide a clear restatement of your research 
 Then, write a paragraph which summarizes the key limitations of your work in Analysis 3. 
 
 - If you see problems with the assumptions behind your choice of interval, that would be a good thing to talk about here, for instance. 
-- If pairing didn't "help" (in the sense that there was no substantial positive correlation between the CHR 2019 and CHR 2024 reports), that would be worth discussing here.
+- If pairing didn't "help" (in the sense that there was no substantial positive correlation between the CHR 2019 and CHR 2025 reports), that would be worth discussing here.
 - Another issue that is worth discussing is your target population, and what evidence you can describe that might indicate whether your selected states are a representative sample of the US as a whole, or perhaps some particular part of the United States.
 - You should also provide at least one useful "next step" that you could take to improve this analysis (just saying "get more data" isn't a sufficient next step.)
 

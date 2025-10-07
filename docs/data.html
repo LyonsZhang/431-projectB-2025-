@@ -209,7 +209,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <div>
     <div class="quarto-title-meta-heading">Modified</div>
     <div class="quarto-title-meta-contents">
-      <p class="date-modified">2025-09-30</p>
+      <p class="date-modified">2025-10-07</p>
     </div>
   </div>
     
@@ -246,7 +246,7 @@ Important
 <ul>
 <li><a href="https://www.countyhealthrankings.org/sites/default/files/media/document/analytic_data2025.csv">the 2025 CHR CSV Analytic Data</a> (a .csv file)</li>
 <li><a href="https://www.countyhealthrankings.org/sites/default/files/media/document/DataDictionary_2025.pdf">the 2025 Data Dictionary</a> (PDF)</li>
-<li><a href="https://www.countyhealthrankings.org/sites/default/files/media/document/2025%20CHRR%20Technical%20Document_1.pdf">the 2025 Technical Document</a></li>
+<li><a href="https://www.countyhealthrankings.org/sites/default/files/media/document/2025%20CHR%20CSV%20SAS%20Analytic%20Documentation.pdf">the 2025 Technical Document</a></li>
 </ul>
 <p>In addition, when building the Codebook as part of your <a href="./plan.html">Project B Plan</a>, you’ll use <a href="https://www.countyhealthrankings.org/health-data/county-health-rankings-measures">this CHR 2025 Measures link</a> to obtain further details on the variables you select.</p>
 </section>
@@ -277,8 +277,8 @@ Important
 <span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(fipscode, county, state, county_clustered, year,</span>
 <span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a>         <span class="fu">ends_with</span>(<span class="st">"rawvalue"</span>))</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </div>
-<p>This code should create a <code>chr_2025_raw</code> tibble with 3195 rows (observations) and 90 columns (variables).</p>
-<p>To complete Task 1, you’ll need to augment the code above to restrict the <code>chr_2025_raw</code> data to include only the <strong>3088</strong> rows which have “county_clustered” values of 1, since the other rows will not be used by us in this project. At the end of Task 1, your <code>chr_2025_raw</code> tibble should have 3088 rows (counties) and 90 columns (variables).</p>
+<p>This code should create a <code>chr_2025_raw</code> tibble with 3204 rows (observations) and 95 columns (variables).</p>
+<p>To complete Task 1, you’ll need to augment the code above to restrict the <code>chr_2025_raw</code> data to include only the <strong>3089</strong> rows which have “county_clustered” values of 1, since the other rows will not be used by us in this project. At the end of Task 1, your <code>chr_2025_raw</code> tibble should have 3089 rows (counties) and 95 columns (variables).</p>
 </section>
 <section id="data-task-2.-select-six-states" class="level1" data-number="4">
 <h1 data-number="4"><span class="header-section-number">4</span> Data Task 2. Select six states</h1>
@@ -484,12 +484,12 @@ Note
 <li>For example, one possible combination would be <code>IN</code> (92), <code>MD</code> (24), <code>NJ</code> (21), <code>OR</code> (36) and <code>WA</code> (39) with <code>OH</code> (88) yielding exactly 300 counties.</li>
 <li>another possibility would be <code>GA</code> (159), <code>TX</code> (244), <code>IL</code> (102), <code>MN</code> (87) and <code>KY</code> (120) with <code>OH</code> (88) yielding exactly 800 counties.</li>
 </ul>
-<p>After making your selection, and filtering the data, you should have a tibble called <code>chr_2025</code> which contains all of the 300-800 counties in your six states, and 90 columns. Be sure that the <code>state</code> variable is now a <em>factor</em> variable, rather than just a <code>character</code> variable in your tibble.</p>
+<p>After making your selection, and filtering the data, you should have a tibble called <code>chr_2025</code> which contains all of the 300-800 counties in your six states, and 95 columns. Be sure that the <code>state</code> variable is now a <em>factor</em> variable, rather than just a <code>character</code> variable in your tibble.</p>
 </section>
 </section>
 <section id="data-task-3.-select-analytic-variables" class="level1" data-number="5">
 <h1 data-number="5"><span class="header-section-number">5</span> Data Task 3. Select analytic variables</h1>
-<p>Next, you will select exactly nine variables (columns) from the 90 you should have at the start of Task 3. These nine variables must include the following four:</p>
+<p>Next, you will select exactly nine variables (columns) from the 95 you should have at the start of Task 3. These nine variables must include the following four:</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 16%">
@@ -551,7 +551,7 @@ Note
 </section>
 <section id="information-to-help-select-and-build-a-codebook" class="level2" data-number="5.2">
 <h2 data-number="5.2" class="anchored" data-anchor-id="information-to-help-select-and-build-a-codebook"><span class="header-section-number">5.2</span> Information to help select and build a codebook</h2>
-<p>The <a href="https://www.countyhealthrankings.org/sites/default/files/media/document/2025%20CHRR%20Technical%20Document_1.pdf">2025 CHR Technical Document</a> file (PDF), and the <a href="https://www.countyhealthrankings.org/sites/default/files/media/document/DataDictionary_2025.pdf">2025 Data Dictionary</a> file (also PDF) are crucial here, as those are the ones that explain what the available variables mean, and how they should be labeled.</p>
+<p>The <a href="https://www.countyhealthrankings.org/sites/default/files/media/document/2025%20CHR%20CSV%20SAS%20Analytic%20Documentation.pdf">2025 CHR Technical Document</a> file (PDF), and the <a href="https://www.countyhealthrankings.org/sites/default/files/media/document/DataDictionary_2025.pdf">2025 Data Dictionary</a> file (also PDF) are crucial here, as those are the ones that explain what the available variables mean, and how they should be labeled.</p>
 <ul>
 <li>In building your codebook for the Project B Plan, you will also need look up each measure you select at <a href="https://www.countyhealthrankings.org/health-data/county-health-rankings-measures">this CHR 2025 Measures link</a>, so now would be a good time to do that, as well.</li>
 </ul>
@@ -853,8 +853,8 @@ Note
 </section>
 <section id="data-task-5.-add-data-from-chr-2019-for-your-analysis-3-outcome" class="level1" data-number="7">
 <h1 data-number="7"><span class="header-section-number">7</span> Data Task 5. Add data from CHR 2019 for your Analysis 3 outcome</h1>
-<p>The data in the <code>431-projectA-chr_2019.csv</code> file on our <a href="https://github.com/THOMASELOVE/431-data">431-data</a> repository should be used to pull in the data from CHR 2019.</p>
-<p>Assuming you have placed the <code>431-projectA-chr_2019.csv</code> file in your R Project directory for Project B, then the following code should pull in the information you’ll need into a tibble.</p>
+<p>The data in the <code>431-projectB-chr_2019.csv</code> file on our <a href="https://github.com/LyonsZhang/PQHS431-data/">431-data</a> repository should be used to pull in the data from CHR 2019.</p>
+<p>Assuming you have placed the <code>431-projectB-chr_2019.csv</code> file in your R Project directory for Project B, then the following code should pull in the information you’ll need into a tibble.</p>
 <div class="cell">
 <div class="sourceCode cell-code" id="cb4"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>chr_2019_raw <span class="ot">&lt;-</span> <span class="fu">read_csv</span>(<span class="st">"431-projectA-chr_2019.csv"</span>, </span>
 <span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>                         <span class="at">guess_max =</span> <span class="dv">4000</span>, </span>
@@ -883,8 +883,7 @@ Note
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Across all of the states you might have selected back in Data Task 3, each of these variables has information for <strong>2,958</strong> ranked counties in CHR 2025. However, <strong>14</strong> counties were ranked in CHR 2025 but not in CHR 2019. When we join the data in CHR 2025 to the data in CHR 2019, there are <strong>14</strong> counties with missing CHR 2019 data on these variables.</p>
-<p><strong>The affected states</strong> are: CO (1 county with missing CHR 2019 data), ID (1), KS (2), MS (1), MT (2), ND (2), NE (1), OR(1), SD (1), TX (1) and UT (1).</p>
+<p>Across all of the states you might have selected back in Data Task 3, each of these variables has information for <strong>2,957</strong> ranked counties in CHR 2025. However, several counties were ranked in CHR 2025 but not in CHR 2019. When we join the data in CHR 2025 to the data in CHR 2019, there are several counties with missing CHR 2019 data on these variables.</p>
 <p>As a result, depending on what states you selected, this joining may or may not produce missing values in your CHR 2019 version of the Analysis 3 outcome.</p>
 </div>
 </div>
@@ -988,6 +987,8 @@ Note
 <li>your selected (and renamed) variable 5 (from CHR 2019),</li>
 <li>the <code>county_clustered</code> variable (whose values must all be 1)</li>
 </ol>
+<p>Then, apply the <code>droplevels()</code> function to your tibble to remove all unused levels from your factors, so, for instance, instead of R thinking your tibble has 51 different <code>state</code> values (including <code>DC</code>), it will correctly understand that you have only 6 now. What you’re looking for is:</p>
+<pre><code>chr_2025 &lt;- chr_2025 |&gt; droplevels()</code></pre>
 <p>Save this final <strong>chr_2025</strong> tibble with 11 variables as an R data set (.Rds file) in your R Project, with the file name <strong>chr_2025_YOURNAME.Rds</strong>. You will share this file with us as part of your Project B Plan. If you like, you can store this <code>.Rds</code> file in a <code>data</code> subdirectory within your R Project.</p>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">

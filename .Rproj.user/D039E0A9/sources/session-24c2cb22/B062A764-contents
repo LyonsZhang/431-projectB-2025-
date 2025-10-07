@@ -12,19 +12,19 @@ knitr::opts_chunk$set(comment = NA)
 
 - The [Data page](data.qmd) describes the data you'll use, and walks you through the required cleaning and development of your final project tibble. 
     - You'll complete six data management tasks. Start this in **early Octobor**.
-- The [Plan page](plan.qmd) describes the Project B Plan, which you will submit in late Octobor, according to the deadline on the Course Calendar. 
+- The [Plan page](plan.qmd) describes the Project B Plan, which you will submit in mid Octobor, according to the deadline on the Course Calendar. 
     - You'll build this Plan in **the first three weeks of Octobor**.
 - The [Analyses page](analyses.qmd) describes the analyses you'll do for the Portfolio **after** we accept your Project B Plan.
 - The [Portfolio page](portfolio.qmd) describes the final Project B submission, which includes a final report, a (recorded) presentation and the self-evaluation. 
     - You will build these items in **November**. 
 - The [Examples page](examples.qmd) provides templates for the Project B Plan and for the Project B Portfolio's Final Report and other useful hints.
-<!-- - The top menu also provides links to [contact us](https://thomaselove.github.io/431-2024/contact.html), and to [the 431 home page](https://thomaselove.github.io/431-2024). -->
+<!-- - The top menu also provides links to [contact us](https://thomaselove.github.io/431-2025/contact.html), and to [the 431 home page](https://thomaselove.github.io/431-2025). -->
 
 Project B can be completed using ideas from Classes 1-15 in the 431 course.
 
 # What is Project B?
 
-Project B is the second of two data science projects you’ll be doing this semester. We've provided lots of guidance and much less flexibility than you’ll have in Project B. Each of you will work with part of the same data set (the [County Health Rankings 2024](https://www.countyhealthrankings.org/explore-health-rankings/rankings-data-documentation) data.) 
+Project B is the second of two data science projects you’ll be doing this semester. We've provided lots of guidance and much less flexibility than you’ll have in Project B. Each of you will work with part of the same data set (the [County Health Rankings 2025](https://www.countyhealthrankings.org/explore-health-rankings/rankings-data-documentation) data.) 
 
 You can work alone, or with **one** other person on this project. 
 
@@ -32,7 +32,7 @@ You can work alone, or with **one** other person on this project.
 
 There are two deadlines, each of which is specified on the Course Calendar.
 
-- The Project B [Plan](plan.qmd) is due in late Octobor. 
+- The Project B [Plan](plan.qmd) is due in mid Octobor. 
     - You'll build a Quarto document (and render it into HTML) documenting the work you do, based on a template we've provided. 
     - You will make selections about states and variables and use them to create a clean "tibble" for the project, and you'll share that tibble with us as an R data frame. Instructions are found on the [Data page](data.qmd).
     - You'll specify your planned research questions and link them to three types of analyses. Instructions for this are on the [Plan page](plan.qmd).
@@ -45,12 +45,12 @@ There are two deadlines, each of which is specified on the Course Calendar.
 
 # The Data
 
-You will be working (mostly) with data from the 2024 edition of [County Health Rankings](https://www.countyhealthrankings.org/).
+You will be working (mostly) with data from the 2025 edition of [County Health Rankings](https://www.countyhealthrankings.org/).
 
 - These data describe most counties in the United States. Counties are located within states in the US. There are 88 counties, for instance, in Ohio.
 - The data are available now (along with extensive additional information) at the [County Health Rankings website](https://www.countyhealthrankings.org/explore-health-rankings/rankings-data-documentation).
 - Everyone in the class will start with the same data set, but will pick a subset of that data that will be different for each project.
-- You'll eventually do three main analyses. Analyses 1 and 2 solely use CHR 2024 data, while Analysis 3 adds some data from CHR 2019.
+- You'll eventually do three main analyses. Analyses 1 and 2 solely use CHR 2025 data, while Analysis 3 adds some data from CHR 2019.
 
 ## Cleaning the Data
 
@@ -80,7 +80,7 @@ Once your Project B Plan is accepted, you will use your final analytic tibble to
 
 1. Visualizing and modeling the relationship between a quantitative outcome and a quantitative predictor, and using the model to make and assess some predictions.
 2. Visualizing and modeling the relationship between a quantitative outcome and a categorical predictor with two levels, and describing the inferences you can make about comparing the centers of the distributions in the two groups.
-3. Visualizing and modeling the relationship between a quantitative outcome reported in 2024 across your sample of counties, and that same outcome as it was reported in 2019, and then describing some inferences you can make regarding that comparison.
+3. Visualizing and modeling the relationship between a quantitative outcome reported in 2025 across your sample of counties, and that same outcome as it was reported in 2019, and then describing some inferences you can make regarding that comparison.
 
 # The Project B Portfolio
 
@@ -114,10 +114,10 @@ Project B is about building relatively simple analyses and visualizing data from
 - Developing appropriate research questions that lead to the identification of smart measures for your three analyses.
 - Regression-based modeling of a quantitative outcome using a quantitative predictor, including discussion of potential transformations, and making predictions.
 - Regression-based comparisons of mean differences for a quantitative outcome across a set of two groups, including appropriate evaluation of the assumptions behind the models you build, and description of inferential results (comparisons).
-- Regression-based comparisons of mean differences when comparing an outcome reported in 2024 to that same outcome reported five years earlier, including appropriate evaluation of the assumptions behind the models you build, and description of inferential results (comparisons).
+- Regression-based comparisons of mean differences when comparing an outcome reported in 2025 to that same outcome reported five years earlier, including appropriate evaluation of the assumptions behind the models you build, and description of inferential results (comparisons).
 
 > Think of a graph as a comparison. All graphs are comparisons (indeed, all statistical analyses are comparisons). If you already have the graph in mind, think of what comparisons it's enabling. Or if you haven't settled on the graph yet, think of what comparisons you'd like to make. [Andrew Gelman](http://andrewgelman.com/2014/03/25/statistical-graphics-course-statistical-graphics-advice/)
 
 <!-- # Questions? -->
 
-<!-- If you have questions, let us know about them using any of the approaches described on our [Contact Us page](https://thomaselove.github.io/431-2024/contact.html). -->
+<!-- If you have questions, let us know about them using any of the approaches described on our [Contact Us page](https://thomaselove.github.io/431-2025/contact.html). -->

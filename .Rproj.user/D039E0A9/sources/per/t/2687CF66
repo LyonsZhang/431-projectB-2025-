@@ -1,27 +1,27 @@
 {
-    "id": "28F02B29",
-    "path": "~/Documents/GitHub/431-projectB-2025/plan.qmd",
-    "project_path": "plan.qmd",
+    "id": "2687CF66",
+    "path": "~/Documents/GitHub/431-projectB-2025/analyses.qmd",
+    "project_path": "analyses.qmd",
     "type": "quarto_markdown",
-    "hash": "0",
+    "hash": "102552473",
     "contents": "",
     "dirty": false,
-    "created": 1759258473624.0,
+    "created": 1759863988420.0,
     "source_on_save": false,
-    "relative_order": 3,
+    "relative_order": 7,
     "properties": {
         "rmdVisualMode": "false",
         "source_window_id": "",
         "Source": "Source",
-        "cursorPosition": "60,84",
-        "scrollLine": "59"
+        "cursorPosition": "72,103",
+        "scrollLine": "69"
     },
     "folds": "",
-    "lastKnownWriteTime": 1759862203,
+    "lastKnownWriteTime": 1759864040,
     "encoding": "UTF-8",
     "collab_server": "",
     "source_window": "",
-    "last_content_update": 1759862203883,
+    "last_content_update": 1759864040192,
     "read_only": false,
     "read_only_alternatives": []
 }

@@ -1,27 +1,27 @@
 {
-    "id": "4A803BE2",
-    "path": "~/Documents/GitHub/431-projectB-2025/examples.qmd",
-    "project_path": "examples.qmd",
+    "id": "075966DC",
+    "path": "~/Documents/GitHub/431-projectB-2025/portfolio.qmd",
+    "project_path": "portfolio.qmd",
     "type": "quarto_markdown",
-    "hash": "0",
+    "hash": "4119397730",
     "contents": "",
     "dirty": false,
-    "created": 1759862850352.0,
+    "created": 1759258528299.0,
     "source_on_save": false,
-    "relative_order": 6,
+    "relative_order": 4,
     "properties": {
         "rmdVisualMode": "false",
         "source_window_id": "",
         "Source": "Source",
-        "cursorPosition": "18,8",
-        "scrollLine": "16"
+        "cursorPosition": "109,95",
+        "scrollLine": "109"
     },
     "folds": "",
-    "lastKnownWriteTime": 1759863916,
+    "lastKnownWriteTime": 1759862789,
     "encoding": "UTF-8",
     "collab_server": "",
     "source_window": "",
-    "last_content_update": 1759863916425,
+    "last_content_update": 1759862789402,
     "read_only": false,
     "read_only_alternatives": []
 }
